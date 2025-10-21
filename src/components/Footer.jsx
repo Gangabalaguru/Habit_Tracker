@@ -12,10 +12,10 @@ const Footer = () => {
         {/* Branding */}
         <div>
           <h3 className="text-sm sm:text-base font-bold bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-500 bg-clip-text text-transparent tracking-wide">
-            Orbit – Build Better Habits 🚀
+            GoalRing – Build Better Habits 🚀
           </h3>
           <p className="text-xs text-gray-400">
-            &copy; {year} Orbit. All Rights Reserved.
+            &copy; {year} GoalRing. All Rights Reserved.
           </p>
         </div>
 

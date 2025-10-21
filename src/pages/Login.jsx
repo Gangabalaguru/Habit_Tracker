@@ -120,7 +120,7 @@ function Login() {
       {/* Login Card */}
       <div className="relative backdrop-blur-xl bg-white/80 border border-white/30 text-gray-900 shadow-2xl rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10 w-full max-w-sm sm:max-w-md transition duration-500 hover:shadow-pink-400/30">
         <h2 className="text-3xl sm:text-4xl font-extrabold bg-gradient-to-r from-indigo-500 to-pink-500 bg-clip-text text-transparent text-center mb-6 sm:mb-8">
-          Log In
+          Login
         </h2>
 
         <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
@@ -152,7 +152,7 @@ function Login() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 hover:from-pink-500 hover:to-indigo-500 text-white font-semibold py-2.5 sm:py-3 rounded-full shadow-lg transition duration-300 disabled:opacity-50 text-sm sm:text-base"
+            className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-500 via-purple-600 to-pink-300 hover:from-pink-500 hover:to-indigo-500 text-white font-semibold py-2.5 sm:py-3 rounded-full shadow-lg transition duration-300 disabled:opacity-50 text-sm sm:text-base"
           >
             {loading ? (
               <>
@@ -160,7 +160,7 @@ function Login() {
                 Logging In...
               </>
             ) : (
-              "Log In"
+              "Login"
             )}
           </button>
         </form>
@@ -168,7 +168,7 @@ function Login() {
         {/* 🧪 Demo Mode Button */}
         <button
           onClick={handleDemoMode}
-          className="mt-4 w-full flex items-center justify-center gap-2 bg-gradient-to-r from-pink-500 to-red-500 hover:from-red-500 hover:to-pink-500 text-white font-semibold py-2.5 sm:py-3 rounded-full shadow-lg transition duration-300 text-sm sm:text-base"
+          className="mt-4 w-full flex items-center justify-center gap-2 bg-gradient-to- bg-indigo-500 to-red-500 hover:from-red-500 hover:to-pink-500 text-white font-semibold py-2.5 sm:py-3 rounded-full shadow-lg transition duration-300 text-sm sm:text-base"
         >
           <Beaker size={18} /> Try Demo Mode
         </button>
@@ -178,7 +178,7 @@ function Login() {
           New user?{" "}
           <Link
             to="/signup"
-            className="text-pink-500 font-semibold hover:underline"
+            className="text-pink-700 font-semibold hover:underline"
           >
             Sign Up
           </Link>
